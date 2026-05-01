@@ -7,11 +7,12 @@ I am a PhD student at Polytechnique Montréal working on quantum software engine
 - [QBridge](https://github.com/mooselab/qbridge)  
   A research framework for evaluating quantum programs under noisy execution, with support for quantum circuit cutting and error mitigation.
 
+- [Quantum Monitoring](https://github.com/mooselab/quantum_monitoring)  
+  A quantum software monitoring project for analyzing execution behavior and reliability of quantum programs.
+
 - [Quantum Execution Time Prediction](https://github.com/mooselab/Quantum-Execution-Time-Prediction)  
   A project on modeling and predicting the execution time of quantum circuits across different quantum backends.
 
-- [Quantum Monitoring](https://github.com/mooselab/quantum_monitoring)  
-  A quantum software monitoring project for analyzing execution behavior and reliability of quantum programs.
 
 ### Research interests
 
